@@ -11,11 +11,16 @@ No Go binary, no Docker, no external services.
 ## Installation
 
 ```r
-# From source (this repo)
-install.packages(".", repos = NULL, type = "source")
+# Install from GitHub
+install.packages("remotes")  # or devtools
+remotes::install_github("YOUR_GITHUB_USERNAME/engram")
+```
 
-# Or source the R files directly in a project:
-for (f in list.files("R", full.names = TRUE)) source(f)
+Or clone and install locally:
+
+```r
+# From a local clone
+install.packages(".", repos = NULL, type = "source")
 ```
 
 Dependencies: `DBI`, `RSQLite` (both on CRAN). `jsonlite` is optional — only
