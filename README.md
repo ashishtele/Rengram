@@ -13,7 +13,7 @@ No Go binary, no Docker, no external services.
 ```r
 # Install from GitHub
 install.packages("remotes")  # or devtools
-remotes::install_github("YOUR_GITHUB_USERNAME/engram")
+remotes::install_github("ashishtele/engram")
 ```
 
 Or clone and install locally:
