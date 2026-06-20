@@ -1,4 +1,4 @@
-# engram <img src="https://img.shields.io/badge/R-package-blue" align="right"/>
+# Rengram <img src="https://img.shields.io/badge/R-package-blue" align="right"/>
 
 > Persistent memory store with SQLite + FTS5, inspired by [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)
 
