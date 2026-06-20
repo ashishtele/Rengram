@@ -1,0 +1,16 @@
+# R build artifacts
+*.Rcheck/
+*.tar.gz
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# package install artifacts
+src/*.o
+src/*.so
+src/*.dll
+
+# OS
+.DS_Store

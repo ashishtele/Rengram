@@ -1,0 +1,22 @@
+Package: engram
+Title: Persistent Memory Store with Full-Text Search
+Version: 0.1.0
+Authors@R: person("engram", role = c("aut", "cre"), email = "you@example.com")
+Description: A persistent memory store backed by SQLite with FTS5 full-text
+    search. Inspired by the Engram project (github.com/Gentleman-Programming/engram),
+    this package provides a session-aware observation store for saving, searching,
+    and retrieving structured notes (decisions, bugfixes, patterns, etc.) across
+    R sessions. Observations are stored in a local SQLite database with WAL mode
+    and FTS5 indexing for fast full-text search.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports:
+    DBI,
+    RSQLite,
+    tools
+Suggests:
+    testthat (>= 3.0.0),
+    jsonlite
+Config/testthat/edition: 3
